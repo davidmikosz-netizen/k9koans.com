@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>K9 Koans</title>
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --text: #1c1b18;
+      --muted: #5c5952;
+      --border: #e3dfd7;
+      --accent: #2f4838;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 2.5rem 1.25rem 4rem;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 2rem;
+    }
+
+    h1 {
+      margin: 0 0 0.35rem;
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .intro p {
+      margin: 0 0 1.15rem;
+      font-size: 1.05rem;
+    }
+
+    hr.section-break {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 2.5rem 0;
+    }
+
+    .videos-heading {
+      margin: 0 0 1.5rem;
+      font-size: 1.35rem;
+      font-weight: 600;
+    }
+
+    .video-list {
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    .video-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+    }
+
+    .video-meta {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.35rem;
+    }
+
+    .video-card h3 {
+      margin: 0 0 0.75rem;
+      font-size: 1.15rem;
+    }
+
+    .video-frame {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #efede8;
+      border: 1px dashed #c8c2b6;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 0.9rem;
+      overflow: hidden;
+    }
+
+    .video-frame video,
+    .video-frame iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    .koan-text {
+      margin: 0;
+      color: var(--text);
+      white-space: pre-line;
+    }
+
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>K9 Koans</h1>
+      <p class="subtitle">Short dialogues and quiet observations from the yard.</p>
+    </header>
+
+    <section class="intro" aria-label="Introduction">
+      <p>
+        Mindfulness starts with noticing what is already happening before habit turns it into a story.
+        In the Zen tradition, koans emerged during the Tang and Song dynasties in China—and later
+        flourished in Japanese Zen—as brief, paradoxical exchanges or questions meant to bypass
+        overthinking and point directly to present awareness.
+      </p>
+      <p>
+        Dogs live in that unadorned immediacy every day, reacting to open doors, passing footsteps,
+        squirrels on branches, and dropped crumbs without waiting for a lecture on impermanence.
+        These short videos pair everyday canine moments with koan-style lines—part philosophy,
+        part deadpan comedy, and a gentle reminder to pay attention.
+      </p>
+    </section>
+
+    <hr class="section-break" />
+
+    <main>
+      <h2 class="videos-heading">Selected Videos (1–10)</h2>
+
+      <div class="video-list">
+        <article class="video-card" id="koan-01">
+          <div class="video-meta">Video 01</div>
+          <h3>The Door &amp; The Yard</h3>
+          <div class="video-frame">Video placeholder (videos/koan-01.mp4)</div>
+          <p class="koan-text"><strong>Gary:</strong> The door is closed.
+<strong>Layla:</strong> The yard is within.
+<strong>Gary:</strong> <em>(tilts head)</em> ...I can't pee in the within, Layla.</p>
+        </article>
+
+        <article class="video-card" id="koan-02">
+          <div class="video-meta">Video 02</div>
+          <h3>The Morning Sniff</h3>
+          <div class="video-frame">Video placeholder (videos/koan-02.mp4)</div>
+          <p class="koan-text"><strong>Gary:</strong> Why sniff the same plant every morning?
+<strong>Layla:</strong> Yesterday's news. Today's editorial.</p>
+        </article>
+
+        <article class="video-card" id="koan-03">
+          <div class="video-meta">Video 03</div>
+          <h3>The Squirrel on the Branch</h3>
+          <div class="video-frame">Video placeholder (videos/koan-03.mp4)</div>
+          <p class="koan-text"><strong>Gary:</strong> The squirrel mocks me from the branch.
+<strong>Layla:</strong> The tree holds the squirrel. You hold the grudge.
+<strong>Gary:</strong> <em>(pauses)</em> ...Still barking at him.</p>
+        </article>
+
+        <article class="video-card" id="koan-04">
+          <div class="video-meta">Video 04</div>
+          <h3>The Delivery Truck</h3>
+          <div class="video-frame">Video placeholder (videos/koan-04.mp4)</div>
+          <p class="koan-text"><strong>Gary:</strong> I barked, and the delivery truck drove away. My power is absolute.
+<strong>Layla:</strong> The truck was always leaving.
+<strong>Gary:</strong> <em>(nods slowly)</em> ...Because it feared my bark.</p>
+        </article>
+
+        <article class="video-card" id="koan-05">
+          <div class="video-meta">Video 05</div>
+          <h3>Chasing the Tail</h3>
+          <div class="video-frame">Video placeholder (videos/koan-05.mp4)</div>
+          <p class="koan-text"><strong>Gary:</strong> I must catch my tail.
+<strong>Layla:</strong> Stop spinning, and it is yours.</p>
+        </article>
+
+        <article class="video-card" id="koan-06">
+          <div class="video-meta">Video 06</div>
+          <h3>Dropping the Ball</h3>
+          <div class="video-frame">Video placeholder (videos/koan-06.mp4)</div>
+          <p class="koan-text"><strong>Gary:</strong> To demand the throw is to be bound by the throw. To drop the ball is freedom.
+<strong>Layla:</strong> Then drop it.
+<strong>Gary:</strong> <em>(holds tighter)</em> ...I’m still working on the letting-go part.</p>
+        </article>
+
+        <article class="video-card" id="koan-07">
+          <div class="video-meta">Video 07</div>
+          <h3>The Good Boy</h3>
+          <div class="video-frame">Video placeholder (videos/koan-07.mp4)</div>
+          <p class="koan-text"><strong>Gary:</strong> Who is the good boy?
+<strong>Layla:</strong> The one who does not ask.</p>
+        </article>
+
+        <article class="video-card" id="koan-08">
+          <div class="video-meta">Video 08</div>
+          <h3>The Mail Carrier</h3>
+          <div class="video-frame">Video placeholder (videos/koan-08.mp4)</div>
+          <p class="koan-text"><strong>Gary:</strong> The mail carrier approaches! We must defend the realm!
+<strong>Layla:</strong> He brings only paper. You bring only noise.</p>
+        </article>
+
+        <article class="video-card" id="koan-09">
+          <div class="video-meta">Video 09</div>
+          <h3>The Cheese Drawer</h3>
+          <div class="video-frame">Video placeholder (videos/koan-09.mp4)</div>
+          <p class="koan-text"><strong>Gary:</strong> I must run to the kitchen! The cheese drawer has opened!
+<strong>Layla:</strong> The cheese will come to those who wait.</p>
+        </article>
+
+        <article class="video-card" id="koan-10">
+          <div class="video-meta">Video 10</div>
+          <h3>The Empty Bowl</h3>
+          <div class="video-frame">Video placeholder (videos/koan-10.mp4)</div>
+          <p class="koan-text">The empty bowl is always full.</p>
+        </article>
+      </div>
+    </main>
+
+    <footer>
+      <p>k9koans.com</p>
+    </footer>
+  </div>
+</body>
+</html>
