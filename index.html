@@ -43,16 +43,11 @@
       letter-spacing: -0.02em;
     }
 
-    .subtitle {
-      margin: 0 0 1.5rem;
-      color: var(--muted);
-      font-size: 1rem;
-    }
-
     .header-art {
       margin: 0;
     }
-.header-art img {
+
+    .header-art img {
       display: block;
       width: 100%;
       max-width: 100%;
@@ -61,7 +56,6 @@
       mix-blend-mode: multiply;
     }
 
-    
     .intro p {
       margin: 0 0 1.15rem;
       font-size: 1.05rem;
@@ -182,10 +176,28 @@
 
     footer {
       margin-top: 3rem;
-      padding-top: 1.25rem;
+      padding-top: 1.5rem;
       border-top: 1px solid var(--border);
       color: var(--muted);
-      font-size: 0.9rem;
+      font-size: 0.92rem;
+    }
+
+    footer p {
+      margin: 0 0 0.65rem;
+    }
+
+    footer p:last-child {
+      margin-bottom: 0;
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    footer a:hover {
+      color: var(--text);
     }
 
     @media (max-width: 640px) {
@@ -199,7 +211,6 @@
   <div class="container">
     <header>
       <h1>K9 Koans</h1>
-    
       <figure class="header-art">
         <img
           src="images/k9koans-header.jpg"
@@ -265,21 +276,19 @@
           </div>
           <p class="koan-text"><strong>Layla:</strong> Staring at the driveway is waiting for the future. Resting on the couch embraces the now.</p>
         </article>
-Knowgoodboy2.mp4
-        
-        <!-- KOAN 02 (PLACEHOLDER) -->
+
+        <!-- KOAN 02 -->
         <article class="video-card" id="koan-02">
           <div class="video-meta">Koan 02</div>
           <h3>Know Your Worth</h3>
           <div class="video-pair">
             <div class="video-slot">
               <div class="slot-label">With Context</div>
-<div class="video-frame has-video">
+              <div class="video-frame has-video">
                 <video controls preload="metadata" playsinline>
                   <source src="videos/VP5Goodboy2.mp4" type="video/mp4" />
                 </video>
-
- </div>
+              </div>
             </div>
             <div class="video-slot">
               <div class="slot-label">Just the Koan</div>
@@ -348,7 +357,17 @@ Knowgoodboy2.mp4
     </main>
 
     <footer>
-      <p>k9koans.com</p>
+      <p>
+        <strong>More quiet tools:</strong> K9 Koans is a companion project to
+        <a href="https://fallow.garden" target="_blank" rel="noopener">fallow.garden</a> —
+        quiet, zero-tracking tools for rest and mindfulness.
+      </p>
+      <p>
+        <strong>Contact &amp; Support:</strong> Questions, thoughts, or koans of your own? Reach out at
+        <a href="mailto:david.mikosz@gmail.com">david.mikosz@gmail.com</a>.
+        If Gary and Layla brought a quiet moment to your day, you can buy me a coffee (or them a tennis ball) via
+        <a href="https://venmo.com/forgoodkarma" target="_blank" rel="noopener">Venmo (@forgoodkarma)</a>.
+      </p>
     </footer>
   </div>
 </body>
