@@ -28,7 +28,7 @@
     }
 
     .container {
-      max-width: 780px;
+      max-width: 900px;
       margin: 0 auto;
     }
 
@@ -54,6 +54,25 @@
       font-size: 1.05rem;
     }
 
+    .intro blockquote {
+      margin: 1.4rem 0;
+      padding: 0.85rem 1.25rem;
+      border-left: 3px solid var(--accent);
+      background: var(--surface);
+      border-radius: 0 8px 8px 0;
+      color: var(--text);
+      font-size: 1.02rem;
+      font-style: italic;
+    }
+
+    .intro blockquote cite {
+      display: block;
+      margin-top: 0.45rem;
+      font-size: 0.88rem;
+      font-style: normal;
+      color: var(--muted);
+    }
+
     hr.section-break {
       border: 0;
       border-top: 1px solid var(--border);
@@ -68,14 +87,14 @@
 
     .video-list {
       display: grid;
-      gap: 1.5rem;
+      gap: 1.75rem;
     }
 
     .video-card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 1.25rem;
+      padding: 1.35rem;
     }
 
     .video-meta {
@@ -84,12 +103,31 @@
       color: var(--accent);
       text-transform: uppercase;
       letter-spacing: 0.04em;
-      margin-bottom: 0.35rem;
+      margin-bottom: 0.3rem;
     }
 
     .video-card h3 {
-      margin: 0 0 0.75rem;
-      font-size: 1.15rem;
+      margin: 0 0 1rem;
+      font-size: 1.2rem;
+    }
+
+    .video-pair {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .video-slot {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .slot-label {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 0.4rem;
     }
 
     .video-frame {
@@ -101,10 +139,18 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      text-align: center;
+      padding: 0.75rem;
       color: var(--muted);
-      font-size: 0.95rem;
-      margin-bottom: 0.9rem;
+      font-size: 0.9rem;
       overflow: hidden;
+    }
+
+    .video-frame.has-video {
+      border-style: solid;
+      border-color: var(--border);
+      background: #000000;
+      padding: 0;
     }
 
     .video-frame video,
@@ -128,6 +174,12 @@
       color: var(--muted);
       font-size: 0.9rem;
     }
+
+    @media (max-width: 640px) {
+      .video-pair {
+        grid-template-columns: 1fr;
+      }
+    }
   </style>
 </head>
 <body>
@@ -141,11 +193,20 @@
       <p>
         Mindfulness starts with noticing what is already happening before habit turns it into a story.
         In the Zen tradition, koans emerged during the Tang and Song dynasties in China—and later
-        flourished in Japanese Zen—as brief, paradoxical exchanges or questions meant to bypass
-        overthinking and point directly to present awareness.
+        flourished in Japanese Zen—as brief, paradoxical exchanges meant to bypass overthinking and
+        point directly to present awareness.
       </p>
+
+      <blockquote>
+        “If you can start the day without caffeine, always be cheerful, eat the same food every day
+        and be grateful for it, let go of resentment, relax without alcohol, and sleep without the
+        aid of drugs… then you are probably the family dog.”
+        <cite>— A classic mindfulness joke often shared by Tara Brach</cite>
+      </blockquote>
+
       <p>
-        Dogs live in that unadorned immediacy every day.  They live impermanence. These short videos pair Gary and Layla with koan-style lines — part philosophy,
+        Dogs live in that unadorned immediacy every day. They live impermanence. Each entry below
+        pairs a short context clip with a brief, standalone koan from Gary and Layla—part philosophy,
         part deadpan comedy, and a gentle reminder to pay attention.
       </p>
     </section>
@@ -153,94 +214,102 @@
     <hr class="section-break" />
 
     <main>
-      <h2 class="videos-heading">Selected Videos (1–10)</h2>
-<div class="video-list">
-  <article class="video-card" id="koan-01">
-    <div class="video-meta">Video 01</div>
-    <h3>Know your worth</h3>
-    <div class="video-frame">
-      <video controls preload="metadata" playsinline>
-        <source src="videos/Knowgoodboy2.mp4" type="video/mp4">
-      </video>
-    </div>
-    <p class="koan-text"><strong>Gary:</strong> One must know their own worth.</p>
-  </article>
+      <h2 class="videos-heading">Koans</h2>
+      <div class="video-list">
+
+        <!-- KOAN 01 -->
+        <article class="video-card" id="koan-01">
+          <div class="video-meta">Koan 01</div>
+          <h3>Embrace the Now</h3>
+          <div class="video-pair">
+            <div class="video-slot">
+              <div class="slot-label">With Context</div>
+              <div class="video-frame has-video">
+                <video controls preload="metadata" playsinline>
+                  <source src="videos/VP4%20Embrace.mp4" type="video/mp4" />
+                </video>
+              </div>
+            </div>
+            <div class="video-slot">
+              <div class="slot-label">Just the Koan</div>
+              <div class="video-frame has-video">
+                <video controls preload="metadata" playsinline>
+                  <source src="videos/EmbraceLayla.mp4" type="video/mp4" />
+                </video>
+              </div>
+            </div>
+          </div>
+          <p class="koan-text"><strong>Layla:</strong> Staring at the driveway is waiting for the future. Resting on the couch embraces the now.</p>
+        </article>
+
+        <!-- KOAN 02 (PLACEHOLDER) -->
         <article class="video-card" id="koan-02">
-          <div class="video-meta">Video 02</div>
-          <h3>Look within</h3>
- <div class="video-frame">
-      <video controls preload="metadata" playsinline>
-        <source src="videos/Yardiswithin2.mp4" type="video/mp4">
-      </video>
-    </div>
-          <p class="koan-text"><strong>Layla:</strong> We can find our own peace within.</p>
+          <div class="video-meta">Koan 02</div>
+          <h3>Coming Soon</h3>
+          <div class="video-pair">
+            <div class="video-slot">
+              <div class="slot-label">With Context</div>
+              <div class="video-frame">Context video placeholder (videos/koan-02-context.mp4)</div>
+            </div>
+            <div class="video-slot">
+              <div class="slot-label">Just the Koan</div>
+              <div class="video-frame">Short clip placeholder (videos/koan-02-short.mp4)</div>
+            </div>
+          </div>
+          <p class="koan-text"><em>Koan text placeholder.</em></p>
         </article>
-  
+
+        <!-- KOAN 03 (PLACEHOLDER) -->
         <article class="video-card" id="koan-03">
-          <div class="video-meta">Video 03</div>
-          <h3>The Squirrel on the Branch</h3>
-          <div class="video-frame">Video placeholder (videos/koan-03.mp4)</div>
-          <p class="koan-text"><strong>Gary:</strong> The squirrel mocks me from the branch.
-<strong>Layla:</strong> The tree holds the squirrel. You hold the grudge.
-<strong>Gary:</strong> <em>(pauses)</em> ...Still barking at him.</p>
+          <div class="video-meta">Koan 03</div>
+          <h3>Coming Soon</h3>
+          <div class="video-pair">
+            <div class="video-slot">
+              <div class="slot-label">With Context</div>
+              <div class="video-frame">Context video placeholder (videos/koan-03-context.mp4)</div>
+            </div>
+            <div class="video-slot">
+              <div class="slot-label">Just the Koan</div>
+              <div class="video-frame">Short clip placeholder (videos/koan-03-short.mp4)</div>
+            </div>
+          </div>
+          <p class="koan-text"><em>Koan text placeholder.</em></p>
         </article>
 
+        <!-- KOAN 04 (PLACEHOLDER) -->
         <article class="video-card" id="koan-04">
-          <div class="video-meta">Video 04</div>
-          <h3>The Delivery Truck</h3>
-          <div class="video-frame">Video placeholder (videos/koan-04.mp4)</div>
-          <p class="koan-text"><strong>Gary:</strong> I barked, and the delivery truck drove away. My power is absolute.
-<strong>Layla:</strong> The truck was always leaving.
-<strong>Gary:</strong> <em>(nods slowly)</em> ...Because it feared my bark.</p>
+          <div class="video-meta">Koan 04</div>
+          <h3>Coming Soon</h3>
+          <div class="video-pair">
+            <div class="video-slot">
+              <div class="slot-label">With Context</div>
+              <div class="video-frame">Context video placeholder (videos/koan-04-context.mp4)</div>
+            </div>
+            <div class="video-slot">
+              <div class="slot-label">Just the Koan</div>
+              <div class="video-frame">Short clip placeholder (videos/koan-04-short.mp4)</div>
+            </div>
+          </div>
+          <p class="koan-text"><em>Koan text placeholder.</em></p>
         </article>
 
+        <!-- KOAN 05 (PLACEHOLDER) -->
         <article class="video-card" id="koan-05">
-          <div class="video-meta">Video 05</div>
-          <h3>Chasing the Tail</h3>
-          <div class="video-frame">Video placeholder (videos/koan-05.mp4)</div>
-          <p class="koan-text"><strong>Gary:</strong> I must catch my tail.
-<strong>Layla:</strong> Stop spinning, and it is yours.</p>
+          <div class="video-meta">Koan 05</div>
+          <h3>Coming Soon</h3>
+          <div class="video-pair">
+            <div class="video-slot">
+              <div class="slot-label">With Context</div>
+              <div class="video-frame">Context video placeholder (videos/koan-05-context.mp4)</div>
+            </div>
+            <div class="video-slot">
+              <div class="slot-label">Just the Koan</div>
+              <div class="video-frame">Short clip placeholder (videos/koan-05-short.mp4)</div>
+            </div>
+          </div>
+          <p class="koan-text"><em>Koan text placeholder.</em></p>
         </article>
 
-        <article class="video-card" id="koan-06">
-          <div class="video-meta">Video 06</div>
-          <h3>Dropping the Ball</h3>
-          <div class="video-frame">Video placeholder (videos/koan-06.mp4)</div>
-          <p class="koan-text"><strong>Gary:</strong> To demand the throw is to be bound by the throw. To drop the ball is freedom.
-<strong>Layla:</strong> Then drop it.
-<strong>Gary:</strong> <em>(holds tighter)</em> ...I’m still working on the letting-go part.</p>
-        </article>
-
-        <article class="video-card" id="koan-07">
-          <div class="video-meta">Video 07</div>
-          <h3>The Good Boy</h3>
-          <div class="video-frame">Video placeholder (videos/koan-07.mp4)</div>
-          <p class="koan-text"><strong>Gary:</strong> Who is the good boy?
-<strong>Layla:</strong> The one who does not ask.</p>
-        </article>
-
-        <article class="video-card" id="koan-08">
-          <div class="video-meta">Video 08</div>
-          <h3>The Mail Carrier</h3>
-          <div class="video-frame">Video placeholder (videos/koan-08.mp4)</div>
-          <p class="koan-text"><strong>Gary:</strong> The mail carrier approaches! We must defend the realm!
-<strong>Layla:</strong> He brings only paper. You bring only noise.</p>
-        </article>
-
-        <article class="video-card" id="koan-09">
-          <div class="video-meta">Video 09</div>
-          <h3>The Cheese Drawer</h3>
-          <div class="video-frame">Video placeholder (videos/koan-09.mp4)</div>
-          <p class="koan-text"><strong>Gary:</strong> I must run to the kitchen! The cheese drawer has opened!
-<strong>Layla:</strong> The cheese will come to those who wait.</p>
-        </article>
-
-        <article class="video-card" id="koan-10">
-          <div class="video-meta">Video 10</div>
-          <h3>The Empty Bowl</h3>
-          <div class="video-frame">Video placeholder (videos/koan-10.mp4)</div>
-          <p class="koan-text">The empty bowl is always full.</p>
-        </article>
       </div>
     </main>
 
