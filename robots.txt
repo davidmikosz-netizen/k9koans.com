@@ -1,0 +1,10 @@
+---
+
+### `robots.txt`
+
+```text
+User-agent: *
+Allow: /
+
+# Uncomment if you add a sitemap.xml later:
+# Sitemap: https://k9koans.com/sitemap.xml
