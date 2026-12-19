@@ -83,25 +83,22 @@
     hr.section-break {
       border: 0;
       border-top: 1px solid var(--border);
-      margin: 2.5rem 0;
+      margin: 2.75rem 0;
     }
 
     .videos-heading {
-      margin: 0 0 1.5rem;
+      margin: 0 0 1.75rem;
       font-size: 1.35rem;
       font-weight: 600;
     }
 
     .video-list {
-      display: grid;
-      gap: 1.75rem;
+      display: flex;
+      flex-direction: column;
     }
 
-    .video-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1.35rem;
+    .koan-entry {
+      padding: 0.25rem 0;
     }
 
     .video-meta {
@@ -109,19 +106,20 @@
       font-weight: 600;
       color: var(--accent);
       text-transform: uppercase;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.05em;
       margin-bottom: 0.3rem;
     }
 
-    .video-card h3 {
+    .koan-entry h3 {
       margin: 0 0 1rem;
-      font-size: 1.2rem;
+      font-size: 1.25rem;
+      font-weight: 600;
     }
 
     .video-pair {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 1rem;
+      gap: 1.15rem;
       margin-bottom: 1rem;
     }
 
@@ -171,7 +169,96 @@
     .koan-text {
       margin: 0;
       color: var(--text);
+      font-size: 1.02rem;
       white-space: pre-line;
+    }
+
+    .zen-divider {
+      display: flex;
+      justify-content: center;
+      margin: 2.5rem 0;
+      color: var(--muted);
+    }
+
+    .zen-divider svg {
+      width: 180px;
+      height: 12px;
+      display: block;
+    }
+
+    .reading-section {
+      margin-top: 0.5rem;
+    }
+
+    .bridge-art {
+      margin: 0 0 2.25rem;
+      text-align: center;
+    }
+
+    .bridge-art img {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      mix-blend-mode: multiply;
+    }
+
+    .bridge-art figcaption {
+      margin-top: 0.75rem;
+      font-family: Georgia, "Times New Roman", serif;
+      font-style: italic;
+      font-size: 1.02rem;
+      color: var(--muted);
+      letter-spacing: 0.01em;
+    }
+
+    .reading-heading {
+      margin: 0 0 1rem;
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: -0.01em;
+    }
+
+    .reading-section p {
+      margin: 0 0 1.1rem;
+      font-size: 1.02rem;
+    }
+
+    .bookshop-note {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .reading-links {
+      margin: 0 0 1.25rem;
+      padding-left: 1.25rem;
+    }
+
+    .reading-links li {
+      margin-bottom: 0.5rem;
+    }
+
+    .reading-links a {
+      color: var(--accent);
+      font-weight: 500;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .reading-links a:hover {
+      color: var(--text);
+    }
+
+    .dog-reading-list {
+      margin-top: 0.75rem;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .dog-reading-list strong {
+      color: var(--text);
     }
 
     footer {
@@ -253,7 +340,7 @@
       <div class="video-list">
 
         <!-- KOAN 01 -->
-        <article class="video-card" id="koan-01">
+        <article class="koan-entry" id="koan-01">
           <div class="video-meta">Koan 01</div>
           <h3>Embrace the Now</h3>
           <div class="video-pair">
@@ -277,8 +364,15 @@
           <p class="koan-text"><strong>Layla:</strong> Staring at the driveway is waiting for the future. Resting on the couch embraces the now.</p>
         </article>
 
+        <div class="zen-divider" aria-hidden="true">
+          <svg viewBox="0 0 240 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 7.5C48 4.2 112 3.4 176 5.4C202 6.2 222 6.8 236 6.1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity="0.55" />
+            <path d="M52 6.8C98 5.2 148 5.1 196 6.6" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" opacity="0.35" />
+          </svg>
+        </div>
+
         <!-- KOAN 02 -->
-        <article class="video-card" id="koan-02">
+        <article class="koan-entry" id="koan-02">
           <div class="video-meta">Koan 02</div>
           <h3>Know Your Worth</h3>
           <div class="video-pair">
@@ -302,8 +396,15 @@
           <p class="koan-text"><strong>Gary:</strong> You are more than good enough.</p>
         </article>
 
-        <!-- KOAN 03 (PLACEHOLDER) -->
-        <article class="video-card" id="koan-03">
+        <!-- UNCOMMENT WHEN READY TO PUBLISH KOAN 03
+        <div class="zen-divider" aria-hidden="true">
+          <svg viewBox="0 0 240 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 7.5C48 4.2 112 3.4 176 5.4C202 6.2 222 6.8 236 6.1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity="0.55" />
+            <path d="M52 6.8C98 5.2 148 5.1 196 6.6" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" opacity="0.35" />
+          </svg>
+        </div>
+
+        <article class="koan-entry" id="koan-03">
           <div class="video-meta">Koan 03</div>
           <h3>Coming Soon</h3>
           <div class="video-pair">
@@ -318,9 +419,17 @@
           </div>
           <p class="koan-text"><em>Koan text placeholder.</em></p>
         </article>
+        -->
 
-        <!-- KOAN 04 (PLACEHOLDER) -->
-        <article class="video-card" id="koan-04">
+        <!-- UNCOMMENT WHEN READY TO PUBLISH KOAN 04
+        <div class="zen-divider" aria-hidden="true">
+          <svg viewBox="0 0 240 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 7.5C48 4.2 112 3.4 176 5.4C202 6.2 222 6.8 236 6.1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity="0.55" />
+            <path d="M52 6.8C98 5.2 148 5.1 196 6.6" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" opacity="0.35" />
+          </svg>
+        </div>
+
+        <article class="koan-entry" id="koan-04">
           <div class="video-meta">Koan 04</div>
           <h3>Coming Soon</h3>
           <div class="video-pair">
@@ -335,9 +444,17 @@
           </div>
           <p class="koan-text"><em>Koan text placeholder.</em></p>
         </article>
+        -->
 
-        <!-- KOAN 05 (PLACEHOLDER) -->
-        <article class="video-card" id="koan-05">
+        <!-- UNCOMMENT WHEN READY TO PUBLISH KOAN 05
+        <div class="zen-divider" aria-hidden="true">
+          <svg viewBox="0 0 240 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 7.5C48 4.2 112 3.4 176 5.4C202 6.2 222 6.8 236 6.1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity="0.55" />
+            <path d="M52 6.8C98 5.2 148 5.1 196 6.6" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" opacity="0.35" />
+          </svg>
+        </div>
+
+        <article class="koan-entry" id="koan-05">
           <div class="video-meta">Koan 05</div>
           <h3>Coming Soon</h3>
           <div class="video-pair">
@@ -352,9 +469,53 @@
           </div>
           <p class="koan-text"><em>Koan text placeholder.</em></p>
         </article>
+        -->
 
       </div>
     </main>
+
+    <hr class="section-break" />
+
+    <section class="reading-section" aria-labelledby="reading-heading">
+      <figure class="bridge-art">
+        <img
+          src="images/Gary%20and%20Layla.webp"
+          alt="Ink and watercolor illustration of Gary sitting happily on a wooden garden bridge with a Private Sign Do Not Read sign, and Layla smiling on the grass surrounded by lavender and pink flowers."
+        />
+        <figcaption>“Gary says don’t read the sign. Layla says the links below are fine.”</figcaption>
+      </figure>
+
+      <h2 class="reading-heading" id="reading-heading">Things to Read About Zen &amp; Mindfulness</h2>
+
+      <p>
+        Researchers and writers like Judson Brewer have pointed out that we can actually become
+        addicted to thinking. Dopamine isn’t the chemical of happiness—it’s the chemical of novelty
+        and anticipation, which makes it all too easy to get swept away by a runaway train of
+        thought. Koans (and dogs!) offer a gentle way to step out of the thought stream and find a
+        little Zen.
+      </p>
+
+      <p class="bookshop-note">
+        These links go to Bookshop.org, which supports independent bookstores in the U.S. and UK:
+      </p>
+
+      <ul class="reading-links">
+        <li>
+          <a href="https://bookshop.org/lists/next-chapter-contemplative-spiritual-path" target="_blank" rel="noopener">
+            Next Chapter: Contemplative &amp; Spiritual Path
+          </a>
+        </li>
+        <li>
+          <a href="https://bookshop.org/lists/mind-attention-restoration" target="_blank" rel="noopener">
+            Mind &amp; Attention Restoration
+          </a>
+        </li>
+      </ul>
+
+      <p class="dog-reading-list">
+        <strong>Reading list for your dogs:</strong> <em>“Woof, ruff, woof, woof, grr. Wag. Wag. Wag.”</em>
+      </p>
+    </section>
 
     <footer>
       <p>
