@@ -17,10 +17,13 @@ The site is intentionally minimal: a single static HTML file with embedded CSS, 
 ```text
 .
 ├── index.html
+├── llms.txt
 ├── README.md
 ├── robots.txt
+├── sitemap.xml
 ├── images/
-│   └── k9koans-header.jpeg
+│   └── k9koans-header.jpg
 └── videos/
     ├── VP4 Embrace.mp4
     └── EmbraceLayla.mp4
+```

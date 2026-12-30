@@ -1,10 +1,8 @@
----
-
-### `robots.txt`
-
-```text
+# robots.txt for k9koans.com
 User-agent: *
 Allow: /
 
-# Uncomment if you add a sitemap.xml later:
-# Sitemap: https://k9koans.com/sitemap.xml
+# Prevent bots from aggressively scraping video binaries
+Disallow: /videos/
+
+Sitemap: https://k9koans.com/sitemap.xml

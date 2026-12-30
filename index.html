@@ -4,6 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>K9 Koans</title>
+  <meta name="description" content="Short dialogues, quiet observations from the yard, and deadpan Zen koans starring Gary and Layla. A zero-tracking companion project to fallow.garden." />
+  <link rel="canonical" href="https://k9koans.com/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%232f4838' stroke-width='5' stroke-linecap='round' stroke-dasharray='118 20'/%3E%3C/svg%3E" />
   <style>
     :root {
       --bg: #faf9f6;
@@ -163,8 +166,7 @@
       padding: 0;
     }
 
-    .video-frame video,
-    .video-frame iframe {
+    .video-frame video {
       width: 100%;
       height: 100%;
       border: 0;
@@ -341,7 +343,8 @@
       </figure>
     </header>
 
-    <section class="intro" aria-label="Introduction">
+    <main>
+      <section class="intro" aria-label="Introduction">
       <p>
         Mindfulness is about noticing what is already happening before habit turns it into a story.
         In the Zen tradition, koans emerged as brief, paradoxical exchanges meant to bypass
@@ -369,8 +372,8 @@
 
     <hr class="section-break" />
 
-    <main>
-      <h2 class="videos-heading">Koans</h2>
+    <section aria-labelledby="videos-heading">
+      <h2 class="videos-heading" id="videos-heading">Koans</h2>
       <div class="video-list">
 
         <!-- KOAN 01 (Paired Videos) -->
@@ -465,7 +468,7 @@
         <!-- KOAN 04 (Paired Videos) -->
         <article class="koan-entry" id="koan-04">
           <div class="video-meta">Koan 04</div>
-          <h3>Holding onto grudges</h3>
+          <h3>Holding Onto Grudges</h3>
           <div class="video-pair">
             <div class="video-slot">
               <div class="slot-label">With Context</div>
@@ -494,13 +497,13 @@
           </svg>
         </div>
 
-        <!-- KOAN 05 (Single Cartoon Attachment -->
+        <!-- KOAN 05 (Single Cartoon Attachment) -->
         <article class="koan-entry" id="koan-05">
           <div class="video-meta">Koan 05</div>
-          <h3>Throw the attachment</h3>
+          <h3>Throw the Attachment</h3>
           <div class="cartoon-single">
              <div class="cartoon-frame has-image">
-              <img src="images/Gary and Ball.jpeg" alt="Attachements" />
+              <img src="images/Gary%20and%20Ball.jpeg" alt="Cartoon illustration of Gary and a tennis ball, reflecting on letting go of yesterday's attachment." loading="lazy" />
             </div>
           </div>
           <p class="koan-text"><em>Do not dwell on yesterday's ball.</em></p>
@@ -539,7 +542,7 @@
         <!-- KOAN 07 (Standalone Video: Layla) -->
         <article class="koan-entry" id="koan-07">
           <div class="video-meta">Koan 07</div>
-          <h3>Further thoughts on barking at others</h3>
+          <h3>Further Thoughts on Barking at Others</h3>
           <div class="video-single">
             <div class="video-slot">
               <div class="video-frame has-video">
@@ -549,35 +552,11 @@
               </div>
             </div>
           </div>
-          <p class="koan-text"><em>Sometimes its better to just let it go.</em></p>
-        </article>
-
-        <div class="zen-divider" aria-hidden="true">
-          <svg viewBox="0 0 240 12" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M4 7.5C48 4.2 112 3.4 176 5.4C202 6.2 222 6.8 236 6.1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity="0.55" />
-            <path d="M52 6.8C98 5.2 148 5.1 196 6.6" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" opacity="0.35" />
-          </svg>
-        </div>
-
-        <!-- KOAN 08 (Single Cartoon Placeholder 2) -->
-        <article class="koan-entry" id="koan-08">
-          <div class="video-meta">Koan 08</div>
-          <h3>Cartoon Koan (Placeholder 2)</h3>
-          <div class="cartoon-single">
-            <div class="cartoon-frame">
-              Cartoon placeholder (images/cartoon-02.jpg)
-            </div>
-            <!-- When ready, replace the div above with:
-            <div class="cartoon-frame has-image">
-              <img src="images/your-cartoon-2.jpg" alt="Description of cartoon koan" />
-            </div>
-            -->
-          </div>
-          <p class="koan-text"><em>Cartoon koan text placeholder.</em></p>
+          <p class="koan-text"><em>Sometimes it's better to just let it go.</em></p>
         </article>
 
       </div>
-    </main>
+    </section>
 
     <hr class="section-break" />
 
@@ -586,6 +565,7 @@
         <img
           src="images/Gary%20and%20Layla.webp"
           alt="Ink and watercolor illustration of Gary sitting happily on a wooden garden bridge with a Private Sign Do Not Read sign, and Layla smiling on the grass surrounded by lavender and pink flowers."
+          loading="lazy"
         />
         <figcaption>“Gary says don’t read the sign. Layla says the links below are fine.”</figcaption>
       </figure>
@@ -606,12 +586,12 @@
 
       <ul class="reading-links">
         <li>
-          <a href="https://bookshop.org/lists/next-chapter-contemplative-spiritual-path" target="_blank" rel="noopener">
+          <a href="https://bookshop.org/lists/next-chapter-contemplative-spiritual-path" target="_blank" rel="noopener noreferrer">
             Next Chapter: Contemplative &amp; Spiritual Path
           </a>
         </li>
         <li>
-          <a href="https://bookshop.org/lists/mind-attention-restoration" target="_blank" rel="noopener">
+          <a href="https://bookshop.org/lists/mind-attention-restoration" target="_blank" rel="noopener noreferrer">
             Mind &amp; Attention Restoration
           </a>
         </li>
@@ -621,18 +601,19 @@
         <strong>Reading list for your dogs:</strong> <em>“Woof, ruff, woof, woof, grr. Wag. Wag. Wag.”</em>
       </p>
     </section>
+    </main>
 
     <footer>
       <p>
         <strong>More quiet tools:</strong> K9 Koans is a companion project to
-        <a href="https://fallow.garden" target="_blank" rel="noopener">fallow.garden</a> —
+        <a href="https://fallow.garden" target="_blank" rel="noopener noreferrer">fallow.garden</a> —
         quiet, zero-tracking tools for rest and mindfulness.
       </p>
       <p>
         <strong>Contact &amp; Support:</strong> Questions, thoughts, or koans of your own? Reach out at
         <a href="mailto:david.mikosz@gmail.com">david.mikosz@gmail.com</a>.
         If Gary and Layla brought a quiet moment to your day, you can buy me a coffee (or them a tennis ball) via
-        <a href="https://venmo.com/forgoodkarma" target="_blank" rel="noopener">Venmo (@forgoodkarma)</a>.
+        <a href="https://venmo.com/forgoodkarma" target="_blank" rel="noopener noreferrer">Venmo (@forgoodkarma)</a>.
       </p>
     </footer>
   </div>
