@@ -15,6 +15,8 @@
       --muted: #5c5952;
       --border: #e3dfd7;
       --accent: #2f4838;
+      --font-serif: "Iowan Old Style", "Apple Garamond", Baskerville, Georgia, serif;
+      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
 
     * {
@@ -23,11 +25,12 @@
 
     body {
       margin: 0;
-      padding: 2.5rem 1.25rem 4rem;
+      padding: 2rem 1.25rem 4rem;
       background: var(--bg);
       color: var(--text);
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-family: var(--font-sans);
       line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
     }
 
     .container {
@@ -36,14 +39,50 @@
     }
 
     header {
-      margin-bottom: 2rem;
+      margin-bottom: 2.25rem;
     }
 
-    h1 {
-      margin: 0 0 1.25rem;
-      font-size: 2rem;
-      font-weight: 700;
+    .threshold-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      padding-bottom: 1.15rem;
+      margin-bottom: 1.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1.threshold-brand {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 1.85rem;
+      font-weight: 500;
       letter-spacing: -0.02em;
+      line-height: 1.2;
+      color: var(--text);
+    }
+
+    .threshold-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      padding: 0.35rem 0.85rem;
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--muted);
+      text-decoration: none;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .threshold-link:hover {
+      color: var(--accent);
+      border-color: var(--accent);
+      background: var(--surface);
     }
 
     .header-art {
@@ -59,9 +98,15 @@
       mix-blend-mode: multiply;
     }
 
+    .intro {
+      max-width: 65ch;
+      margin: 0 auto;
+      font-family: var(--font-serif);
+    }
+
     .intro p {
       margin: 0 0 1.15rem;
-      font-size: 1.05rem;
+      font-size: 1.08rem;
     }
 
     .intro blockquote {
@@ -71,14 +116,16 @@
       background: var(--surface);
       border-radius: 0 8px 8px 0;
       color: var(--text);
-      font-size: 1.02rem;
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
       font-style: italic;
     }
 
     .intro blockquote cite {
       display: block;
       margin-top: 0.45rem;
-      font-size: 0.88rem;
+      font-family: var(--font-sans);
+      font-size: 0.86rem;
       font-style: normal;
       color: var(--muted);
     }
@@ -91,8 +138,9 @@
 
     .videos-heading {
       margin: 0 0 1.75rem;
-      font-size: 1.35rem;
-      font-weight: 600;
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      font-weight: 500;
     }
 
     .video-list {
@@ -105,18 +153,20 @@
     }
 
     .video-meta {
-      font-size: 0.85rem;
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
       font-weight: 600;
       color: var(--accent);
       text-transform: uppercase;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.06em;
       margin-bottom: 0.3rem;
     }
 
     .koan-entry h3 {
       margin: 0 0 1rem;
-      font-size: 1.25rem;
-      font-weight: 600;
+      font-family: var(--font-serif);
+      font-size: 1.32rem;
+      font-weight: 500;
     }
 
     .video-pair {
@@ -126,9 +176,14 @@
       margin-bottom: 1rem;
     }
 
-    .video-single,
+    .video-single {
+      max-width: 640px;
+      margin: 0 auto 1rem;
+    }
+
     .cartoon-single {
-      margin-bottom: 1rem;
+      max-width: 520px;
+      margin: 0 auto 1rem;
     }
 
     .video-slot {
@@ -162,7 +217,7 @@
     .video-frame.has-video {
       border-style: solid;
       border-color: var(--border);
-      background: #000000;
+      background: #efede8;
       padding: 0;
     }
 
@@ -171,6 +226,7 @@
       height: 100%;
       border: 0;
       display: block;
+      background: #efede8;
     }
 
     .cartoon-frame {
@@ -196,17 +252,62 @@
 
     .cartoon-frame img {
       display: block;
-      width: 100%;
+      width: auto;
       max-width: 100%;
+      max-height: 75vh;
       height: auto;
+      margin: 0 auto;
+      object-fit: contain;
       border-radius: 8px;
       mix-blend-mode: multiply;
     }
 
+    .koan-transcript {
+      max-width: 65ch;
+      margin-top: 0.35rem;
+    }
+
+    .koan-transcript summary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      cursor: pointer;
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+      font-weight: 500;
+      color: var(--muted);
+      padding: 0.2rem 0;
+      list-style: none;
+      user-select: none;
+      transition: color 0.15s ease;
+    }
+
+    .koan-transcript summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .koan-transcript summary::before {
+      content: "▸";
+      font-size: 0.78rem;
+      transition: transform 0.15s ease;
+      display: inline-block;
+    }
+
+    .koan-transcript[open] summary::before {
+      transform: rotate(90deg);
+    }
+
+    .koan-transcript summary:hover {
+      color: var(--accent);
+    }
+
     .koan-text {
-      margin: 0;
+      margin: 0.55rem 0 0;
+      padding: 0.65rem 0.95rem;
+      border-left: 2px solid var(--border);
       color: var(--text);
-      font-size: 1.02rem;
+      font-family: var(--font-serif);
+      font-size: 1.04rem;
       white-space: pre-line;
     }
 
@@ -224,7 +325,9 @@
     }
 
     .reading-section {
-      margin-top: 0.5rem;
+      max-width: 65ch;
+      margin: 0.5rem auto 0;
+      font-family: var(--font-serif);
     }
 
     .bridge-art {
@@ -243,7 +346,7 @@
 
     .bridge-art figcaption {
       margin-top: 0.75rem;
-      font-family: Georgia, "Times New Roman", serif;
+      font-family: var(--font-serif);
       font-style: italic;
       font-size: 1.02rem;
       color: var(--muted);
@@ -252,15 +355,16 @@
 
     .reading-heading {
       margin: 0 0 1rem;
-      font-size: 1.35rem;
-      font-weight: 600;
+      font-family: var(--font-serif);
+      font-size: 1.4rem;
+      font-weight: 500;
       color: var(--accent);
       letter-spacing: -0.01em;
     }
 
     .reading-section p {
       margin: 0 0 1.1rem;
-      font-size: 1.02rem;
+      font-size: 1.05rem;
     }
 
     .bookshop-note {
@@ -299,7 +403,8 @@
     }
 
     footer {
-      margin-top: 3rem;
+      max-width: 65ch;
+      margin: 3rem auto 0;
       padding-top: 1.5rem;
       border-top: 1px solid var(--border);
       color: var(--muted);
@@ -334,7 +439,10 @@
 <body>
   <div class="container">
     <header>
-      <h1>K9 Koans</h1>
+      <nav class="threshold-bar" aria-label="Companion site">
+        <h1 class="threshold-brand">K9 Koans</h1>
+        <a class="threshold-link" href="https://fallow.garden" target="_blank" rel="noopener noreferrer">&larr; fallow.garden</a>
+      </nav>
       <figure class="header-art">
         <img
           src="images/k9koans-header.jpg"
@@ -385,7 +493,7 @@
               <div class="slot-label">With Context</div>
               <div class="video-frame has-video">
                 <video controls preload="metadata" playsinline>
-                  <source src="videos/VP4%20Embrace.mp4" type="video/mp4" />
+                  <source src="videos/VP4%20Embrace.mp4#t=0.001" type="video/mp4" />
                 </video>
               </div>
             </div>
@@ -393,12 +501,15 @@
               <div class="slot-label">Just the Koan</div>
               <div class="video-frame has-video">
                 <video controls preload="metadata" playsinline>
-                  <source src="videos/EmbraceLayla.mp4" type="video/mp4" />
+                  <source src="videos/EmbraceLayla.mp4#t=0.001" type="video/mp4" />
                 </video>
               </div>
             </div>
           </div>
-          <p class="koan-text"><strong>Layla:</strong> Don't wait for the future, embrace the now.</p>
+          <details class="koan-transcript">
+            <summary>Read transcript</summary>
+            <p class="koan-text"><strong>Layla:</strong> Don't wait for the future, embrace the now.</p>
+          </details>
         </article>
 
         <div class="zen-divider" aria-hidden="true">
@@ -417,7 +528,7 @@
               <div class="slot-label">With Context</div>
               <div class="video-frame has-video">
                 <video controls preload="metadata" playsinline>
-                  <source src="videos/VP5Goodboy2.mp4" type="video/mp4" />
+                  <source src="videos/VP5Goodboy2.mp4#t=0.001" type="video/mp4" />
                 </video>
               </div>
             </div>
@@ -425,12 +536,15 @@
               <div class="slot-label">Just the Koan</div>
               <div class="video-frame has-video">
                 <video controls preload="metadata" playsinline>
-                  <source src="videos/Knowgoodboy2.mp4" type="video/mp4" />
+                  <source src="videos/Knowgoodboy2.mp4#t=0.001" type="video/mp4" />
                 </video>
               </div>
             </div>
           </div>
-          <p class="koan-text"><strong>Gary:</strong> You are more than good enough.</p>
+          <details class="koan-transcript">
+            <summary>Read transcript</summary>
+            <p class="koan-text"><strong>Gary:</strong> You are more than good enough.</p>
+          </details>
         </article>
 
         <div class="zen-divider" aria-hidden="true">
@@ -448,14 +562,17 @@
             <div class="video-slot">
               <div class="video-frame has-video">
                 <video controls preload="metadata" playsinline>
-                  <source src="videos/Barking.mp4" type="video/mp4" />
+                  <source src="videos/Barking.mp4#t=0.001" type="video/mp4" />
                 </video>
               </div>
             </div>
           </div>
-          <p class="koan-text"><strong>Gary:</strong> I barked, and the truck went away.
+          <details class="koan-transcript">
+            <summary>Read transcript</summary>
+            <p class="koan-text"><strong>Gary:</strong> I barked, and the truck went away.
 <strong>Layla:</strong> The truck was always leaving.
 <strong>Gary:</strong> Yep, it feared my bark.</p>
+          </details>
         </article>
 
         <div class="zen-divider" aria-hidden="true">
@@ -474,7 +591,7 @@
               <div class="slot-label">With Context</div>
               <div class="video-frame has-video">
                 <video controls preload="metadata" playsinline>
-                  <source src="videos/Squirrelwhole.mp4" type="video/mp4" />
+                  <source src="videos/Squirrelwhole.mp4#t=0.001" type="video/mp4" />
                 </video>
               </div>
             </div>
@@ -482,12 +599,15 @@
               <div class="slot-label">Just the Koan</div>
               <div class="video-frame has-video">
                 <video controls preload="metadata" playsinline>
-                  <source src="videos/Squirrelkoanonly.mp4" type="video/mp4" />
+                  <source src="videos/Squirrelkoanonly.mp4#t=0.001" type="video/mp4" />
                 </video>
               </div>
             </div>
           </div>
-          <p class="koan-text"><strong>Gary</strong> and <strong>Layla:</strong> Holding a grudge takes effort, be sure you want to or let it go.</p>
+          <details class="koan-transcript">
+            <summary>Read transcript</summary>
+            <p class="koan-text"><strong>Gary</strong> and <strong>Layla:</strong> Holding a grudge takes effort, be sure you want to or let it go.</p>
+          </details>
         </article>
 
         <div class="zen-divider" aria-hidden="true">
@@ -506,7 +626,10 @@
               <img src="images/Gary%20and%20Ball.jpeg" alt="Cartoon illustration of Gary and a tennis ball, reflecting on letting go of yesterday's attachment." loading="lazy" />
             </div>
           </div>
-          <p class="koan-text"><em>Do not dwell on yesterday's ball.</em></p>
+          <details class="koan-transcript">
+            <summary>Read transcript</summary>
+            <p class="koan-text"><em>Do not dwell on yesterday's ball.</em></p>
+          </details>
         </article>
 
         <div class="zen-divider" aria-hidden="true">
@@ -524,12 +647,15 @@
             <div class="video-slot">
               <div class="video-frame has-video">
                 <video controls preload="metadata" playsinline>
-                  <source src="videos/barking2.mp4" type="video/mp4" />
+                  <source src="videos/barking2.mp4#t=0.001" type="video/mp4" />
                 </video>
               </div>
             </div>
           </div>
-          <p class="koan-text"><strong>Gary:</strong> I bark at you but once outside, I hear you without barking back.</p>
+          <details class="koan-transcript">
+            <summary>Read transcript</summary>
+            <p class="koan-text"><strong>Gary:</strong> I bark at you but once outside, I hear you without barking back.</p>
+          </details>
         </article>
 
         <div class="zen-divider" aria-hidden="true">
@@ -547,12 +673,15 @@
             <div class="video-slot">
               <div class="video-frame has-video">
                 <video controls preload="metadata" playsinline>
-                  <source src="videos/letgolayla.mp4" type="video/mp4" />
+                  <source src="videos/letgolayla.mp4#t=0.001" type="video/mp4" />
                 </video>
               </div>
             </div>
           </div>
-          <p class="koan-text"><em>Sometimes it's better to just let it go.</em></p>
+          <details class="koan-transcript">
+            <summary>Read transcript</summary>
+            <p class="koan-text"><em>Sometimes it's better to just let it go.</em></p>
+          </details>
         </article>
 
       </div>
